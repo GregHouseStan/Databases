@@ -1,6 +1,6 @@
-package Repository;
+package com.example.Databases.Repository;
 
-import Model.Purchase;
+import com.example.Databases.Model.Purchase;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.jdbc.core.RowMapper;
 import org.springframework.stereotype.Repository;

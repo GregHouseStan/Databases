@@ -1,4 +1,4 @@
-package Model;
+package com.example.Databases.Model;
 
 import java.math.BigDecimal;
 
